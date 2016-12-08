@@ -257,6 +257,5 @@ Note:
 ======
 Kindly   see    the  WDBASQL  pdf   for  more   details  about  WDBASQL  Tutorial.
 
-
-
+Note:  WDBSQL   is  a  securable  database   and  it  is  the  common   database  for  C#,JAVA,etc,and  all  WRIT  programming Languages
 
